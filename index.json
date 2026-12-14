@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-15",
+      "file": "2026-12-15 - Bản tin sáng.md",
+      "label": "15/12/2026",
+      "summary": "Việt Nam – Hoa Kỳ kết thúc đàm phán thương mại đối ứng, Phố Wall tiếp tục giảm, HoSE công bố 131 cổ phiếu dự kiến vào Prime Board."
+    },
+    {
       "date": "2026-12-14",
       "file": "2026-12-14 - Bản tin sáng.md",
       "label": "14/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-17 - Bản tin sáng.md",
       "label": "17/10/2026",
       "summary": "Chính phủ yêu cầu hạ lãi suất cho vay 1,5–2%; VN-Index hồi về ~1.706 nhưng khối ngoại bán ròng 18 phiên; Nasdaq −2,14% vì lo ngại bong bóng AI."
-    },
-    {
-      "date": "2026-10-16",
-      "file": "2026-10-16 - Bản tin sáng.md",
-      "label": "16/10/2026",
-      "summary": "Phiên 15/10 VN-Index thủng 1.700 điểm; bán tháo chip toàn cầu, Kospi −7,6%; PPI Mỹ tháng 9 tăng 1,3%."
     }
   ]
 }
