@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-17",
+      "file": "2026-12-17 - Bản tin sáng.md",
+      "label": "17/12/2026",
+      "summary": "Phố Wall hồi phục nhờ cổ phiếu chip; VN-Index giảm phiên thứ hai, khối ngoại bán ròng gần 590 tỷ; giá BĐS đã giảm 5–20%."
+    },
+    {
       "date": "2026-12-16",
       "file": "2026-12-16 - Bản tin sáng.md",
       "label": "16/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-19 - Bản tin sáng.md",
       "label": "19/10/2026",
       "summary": "NHNN yêu cầu giảm ít nhất 0,5% lãi suất tiết kiệm, Việt Nam ký FTA với EFTA, và cuộc đua điện năng cho AI."
-    },
-    {
-      "date": "2026-10-18",
-      "file": "2026-10-18 - Bản tin sáng.md",
-      "label": "18/10/2026",
-      "summary": "Vietcombank, BIDV giảm lãi vay tới 2%; Chính phủ đặt mục tiêu tăng trưởng 2027 từ 10%; dầu Brent chạm 110 USD."
     }
   ]
 }
