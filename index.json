@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-19",
+      "file": "2026-12-19 - Bản tin sáng.md",
+      "label": "19/12/2026",
+      "summary": "Phố Wall tăng 3 phiên liền; VN-Index giảm phiên thứ tư về 1.643 điểm, khối ngoại mua ròng phiên ETF; Thủ Thiêm chốt đấu giá 3.790 căn hơn 18.300 tỷ."
+    },
+    {
       "date": "2026-12-18",
       "file": "2026-12-18 - Bản tin sáng.md",
       "label": "18/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-21 - Bản tin sáng.md",
       "label": "21/10/2026",
       "summary": "15 ngân hàng giảm lãi suất tiết kiệm 0,5–0,7%, dầu Brent lên cao nhất 5 tháng, và cuộc chiến năng lực tính toán AI."
-    },
-    {
-      "date": "2026-10-20",
-      "file": "2026-10-20 - Bản tin sáng.md",
-      "label": "20/10/2026",
-      "summary": "Thống đốc yêu cầu xem xét giảm lãi cả khoản vay cũ, VN-Index xuống dưới 1.690 điểm, Phố Wall hồi phục nhờ cổ phiếu chip."
     }
   ]
 }
