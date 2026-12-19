@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-20",
+      "file": "2026-12-20 - Bản tin sáng.md",
+      "label": "20/12/2026",
+      "summary": "VN-Index mất mốc 1.650 sau tuần giảm, khối ngoại bán ròng 1.500 tỷ; Phố Wall hồi mạnh cuối tuần; 63% người mua cho rằng đã đến lúc bắt đáy BĐS."
+    },
+    {
       "date": "2026-12-19",
       "file": "2026-12-19 - Bản tin sáng.md",
       "label": "19/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-22 - Bản tin sáng.md",
       "label": "22/10/2026",
       "summary": "VN-Index tăng 46,7 điểm lên 1.738 điểm, NHNN giục giảm lãi suất tiết kiệm trên mọi kênh, Meta và Tesla báo lãi vượt kỳ vọng."
-    },
-    {
-      "date": "2026-10-21",
-      "file": "2026-10-21 - Bản tin sáng.md",
-      "label": "21/10/2026",
-      "summary": "15 ngân hàng giảm lãi suất tiết kiệm 0,5–0,7%, dầu Brent lên cao nhất 5 tháng, và cuộc chiến năng lực tính toán AI."
     }
   ]
 }
