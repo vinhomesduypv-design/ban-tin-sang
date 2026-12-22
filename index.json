@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-23",
+      "file": "2026-12-23 - Bản tin sáng.md",
+      "label": "23/12/2026",
+      "summary": "VN-Index đảo chiều chấm dứt 5 phiên giảm, khối ngoại mua ròng 385 tỷ; Phố Wall giảm vì dự luật chip; hôm nay phiên cuối của gần 300 mã HNX."
+    },
+    {
       "date": "2026-12-22",
       "file": "2026-12-22 - Bản tin sáng.md",
       "label": "22/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-25 - Bản tin sáng.md",
       "label": "25/10/2026",
       "summary": "Vàng thế giới xuống dưới 4.000 USD, tuần tới Fed họp cùng ngày Microsoft và Alphabet báo kết quả, TP HCM quy định thời hạn bán hàng dự án."
-    },
-    {
-      "date": "2026-10-24",
-      "file": "2026-10-24 - Bản tin sáng.md",
-      "label": "24/10/2026",
-      "summary": "Dầu Brent vượt 115 USD, VN-Index tăng 4% trong tuần lên 1.774 điểm, OpenAI ngừng huấn luyện AI trên Internet trực tiếp."
     }
   ]
 }
