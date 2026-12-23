@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-24",
+      "file": "2026-12-24 - Bản tin sáng.md",
+      "label": "24/12/2026",
+      "summary": "VN-Index mất 14 điểm về 1.605, khối ngoại bán ròng; Phố Wall hồi phục nhờ Nvidia; gần 300 mã HNX nghỉ 24–25/12 trước khi lên HoSE."
+    },
+    {
       "date": "2026-12-23",
       "file": "2026-12-23 - Bản tin sáng.md",
       "label": "23/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-26 - Bản tin sáng.md",
       "label": "26/10/2026",
       "summary": "Tuần Fed, ECB, BoJ và Big Tech báo kết quả, dầu biến động sau tin tấn công Aramco, thanh khoản bất động sản chịu áp lực chi phí vốn."
-    },
-    {
-      "date": "2026-10-25",
-      "file": "2026-10-25 - Bản tin sáng.md",
-      "label": "25/10/2026",
-      "summary": "Vàng thế giới xuống dưới 4.000 USD, tuần tới Fed họp cùng ngày Microsoft và Alphabet báo kết quả, TP HCM quy định thời hạn bán hàng dự án."
     }
   ]
 }
