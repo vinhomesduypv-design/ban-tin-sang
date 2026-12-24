@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-25",
+      "file": "2026-12-25 - Bản tin sáng.md",
+      "label": "25/12/2026",
+      "summary": "VN-Index mất 34 điểm thủng 1.600, khối ngoại mua ròng; Phố Wall lập kỷ lục đêm Giáng sinh; xuất nhập khẩu kỷ lục khoảng 1.255 tỷ USD."
+    },
+    {
       "date": "2026-12-24",
       "file": "2026-12-24 - Bản tin sáng.md",
       "label": "24/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-27 - Bản tin sáng.md",
       "label": "27/10/2026",
       "summary": "Anthropic nộp hồ sơ IPO, VN-Index giảm 10,6 điểm khi khối ngoại bán gần 900 tỷ, lãi suất ưu đãi hạ về 8–9%."
-    },
-    {
-      "date": "2026-10-26",
-      "file": "2026-10-26 - Bản tin sáng.md",
-      "label": "26/10/2026",
-      "summary": "Tuần Fed, ECB, BoJ và Big Tech báo kết quả, dầu biến động sau tin tấn công Aramco, thanh khoản bất động sản chịu áp lực chi phí vốn."
     }
   ]
 }
