@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-26",
+      "file": "2026-12-26 - Bản tin sáng.md",
+      "label": "26/12/2026",
+      "summary": "VN-Index mất 70 điểm trong tuần về 1.573, khối ngoại bán ròng 913 tỷ; Phố Wall tăng 1,8% tuần Giáng sinh; 299 mã HNX lên HoSE từ 28/12."
+    },
+    {
       "date": "2026-12-25",
       "file": "2026-12-25 - Bản tin sáng.md",
       "label": "25/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-28 - Bản tin sáng.md",
       "label": "28/10/2026",
       "summary": "Fed công bố lãi suất đêm nay, VN-Index giảm phiên thứ 3 về 1.761 điểm, Microsoft mời 60.000 nhân viên nghỉ để dồn tiền cho AI."
-    },
-    {
-      "date": "2026-10-27",
-      "file": "2026-10-27 - Bản tin sáng.md",
-      "label": "27/10/2026",
-      "summary": "Anthropic nộp hồ sơ IPO, VN-Index giảm 10,6 điểm khi khối ngoại bán gần 900 tỷ, lãi suất ưu đãi hạ về 8–9%."
     }
   ]
 }
