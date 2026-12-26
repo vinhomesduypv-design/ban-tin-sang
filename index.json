@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-27",
+      "file": "2026-12-27 - Bản tin sáng.md",
+      "label": "27/12/2026",
+      "summary": "VAT trở lại 10% từ 1/1/2027; tuần cuối năm 299 mã HNX lên HoSE và 18 doanh nghiệp chốt cổ tức; duyệt 143.000 tỷ lưới điện, 37.400 tỷ metro Hà Nội."
+    },
+    {
       "date": "2026-12-26",
       "file": "2026-12-26 - Bản tin sáng.md",
       "label": "26/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-29 - Bản tin sáng.md",
       "label": "29/10/2026",
       "summary": "Fed giữ lãi suất nhưng 2 phiếu muốn tăng, Microsoft tăng còn Alphabet giảm mạnh sau kết quả, nhà ở xã hội không được bán lại theo giá thị trường."
-    },
-    {
-      "date": "2026-10-28",
-      "file": "2026-10-28 - Bản tin sáng.md",
-      "label": "28/10/2026",
-      "summary": "Fed công bố lãi suất đêm nay, VN-Index giảm phiên thứ 3 về 1.761 điểm, Microsoft mời 60.000 nhân viên nghỉ để dồn tiền cho AI."
     }
   ]
 }
