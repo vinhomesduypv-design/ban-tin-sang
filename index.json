@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-28",
+      "file": "2026-12-28 - Bản tin sáng.md",
+      "label": "28/12/2026",
+      "summary": "299 mã HNX lên HoSE từ hôm nay; giá nhà hạ nhiệt 5–20%, mục tiêu 176.000 căn NOXH năm 2027; Thủ tướng yêu cầu xem lại giai đoạn 2 sân bay Long Thành."
+    },
+    {
       "date": "2026-12-27",
       "file": "2026-12-27 - Bản tin sáng.md",
       "label": "27/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-10-30 - Bản tin sáng.md",
       "label": "30/10/2026",
       "summary": "Alphabet mất 12,6%, Amazon và Intel giảm sâu sau giờ; lạm phát PCE Mỹ 3,6%; VN-Index giảm 11 điểm."
-    },
-    {
-      "date": "2026-10-29",
-      "file": "2026-10-29 - Bản tin sáng.md",
-      "label": "29/10/2026",
-      "summary": "Fed giữ lãi suất nhưng 2 phiếu muốn tăng, Microsoft tăng còn Alphabet giảm mạnh sau kết quả, nhà ở xã hội không được bán lại theo giá thị trường."
     }
   ]
 }
