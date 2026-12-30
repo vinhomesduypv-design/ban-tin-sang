@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2026-12-31",
+      "file": "2026-12-31 - Bản tin sáng.md",
+      "label": "31/12/2026",
+      "summary": "Phiên cuối năm 2026, VN-Index quanh 1.575, VNDIRECT dự báo đáy quý I/2027; Phố Wall giảm 3 phiên vì lo Fed tăng lãi suất; đầu tư công giải ngân 93,9%."
+    },
+    {
       "date": "2026-12-30",
       "file": "2026-12-30 - Bản tin sáng.md",
       "label": "30/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-11-02 - Bản tin sáng.md",
       "label": "02/11/2026",
       "summary": "Tuần có bầu cử giữa kỳ và báo cáo việc làm Mỹ; Vinhomes lãi hơn 100.000 tỷ trong 4 quý, ngân hàng lãi quý 3 tăng 24%; OpenAI hạ mục tiêu gọi vốn"
-    },
-    {
-      "date": "2026-11-01",
-      "file": "2026-11-01 - Bản tin sáng.md",
-      "label": "01/11/2026",
-      "summary": "Giá điện giảm 2% từ 1/11; chi tiêu AI lộ vết nứt khi Big Tech âm dòng tiền và vay nợ gấp 3; tuần tới có bầu cử giữa kỳ Mỹ và báo cáo việc làm"
     }
   ]
 }
