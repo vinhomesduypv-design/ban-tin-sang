@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2027-01-01",
+      "file": "2027-01-01 - Bản tin sáng.md",
+      "label": "01/01/2027",
+      "summary": "VN-Index khép năm 2026 ở 1.579,9 điểm, mất 11,46%; S&P 500 tăng 6%, năm yếu nhất từ 2022; VAT 10% và nhiều chính sách mới có hiệu lực từ hôm nay."
+    },
+    {
       "date": "2026-12-31",
       "file": "2026-12-31 - Bản tin sáng.md",
       "label": "31/12/2026",
@@ -353,12 +359,6 @@
       "file": "2026-11-03 - Bản tin sáng.md",
       "label": "03/11/2026",
       "summary": "VN-Index mất 31 điểm về quanh 1.711, khối ngoại xả ngân hàng; dầu Brent giảm 7,6%, Apple vượt dự báo; hôm nay Mỹ bầu cử giữa kỳ"
-    },
-    {
-      "date": "2026-11-02",
-      "file": "2026-11-02 - Bản tin sáng.md",
-      "label": "02/11/2026",
-      "summary": "Tuần có bầu cử giữa kỳ và báo cáo việc làm Mỹ; Vinhomes lãi hơn 100.000 tỷ trong 4 quý, ngân hàng lãi quý 3 tăng 24%; OpenAI hạ mục tiêu gọi vốn"
     }
   ]
 }
