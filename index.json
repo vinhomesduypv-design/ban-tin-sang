@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "date": "2027-01-02",
+      "file": "2027-01-02 - Bản tin sáng.md",
+      "label": "02/01/2027",
+      "summary": "VinaCapital dự báo VN-Index tăng 10–13% năm 2027; vàng SJC vượt 133 triệu đồng/lượng ngày đầu năm; TP.HCM thu ngân sách vượt 1 triệu tỷ đồng."
+    },
+    {
       "date": "2027-01-01",
       "file": "2027-01-01 - Bản tin sáng.md",
       "label": "01/01/2027",
@@ -353,12 +359,6 @@
       "file": "2026-11-04 - Bản tin sáng.md",
       "label": "04/11/2026",
       "summary": "VN-Index thủng 1.700 điểm, khối ngoại bán ròng 30.000 tỷ từ khi nâng hạng; Mỹ kiểm phiếu bầu cử giữa kỳ, Apple giảm 1,9%; Anthropic cảnh báo AI sắp tự tăng tốc"
-    },
-    {
-      "date": "2026-11-03",
-      "file": "2026-11-03 - Bản tin sáng.md",
-      "label": "03/11/2026",
-      "summary": "VN-Index mất 31 điểm về quanh 1.711, khối ngoại xả ngân hàng; dầu Brent giảm 7,6%, Apple vượt dự báo; hôm nay Mỹ bầu cử giữa kỳ"
     }
   ]
 }
